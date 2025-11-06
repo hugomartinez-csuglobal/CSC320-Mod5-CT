@@ -1,0 +1,40 @@
+START
+
+Initialize an ArrayList called daysOfWeek with values: 
+  "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"
+
+Initialize an empty ArrayList called temperatures
+
+FOR each day in daysOfWeek
+    PROMPT user to enter the average temperature for that day
+    READ user input and ADD the temperature to the temperatures ArrayList
+END FOR
+
+PROMPT user to enter a day of the week OR enter "week" to display all temperatures and the weekly average
+READ user input and store in variable inputDay
+CONVERT inputDay to lowercase for comparison
+
+IF inputDay is equal to "week"
+    INITIALIZE total = 0
+
+    FOR each index in the daysOfWeek ArrayList
+        DISPLAY the day at current index and corresponding temperature at the same index followed by the word "degrees"
+        ADD temperature at current index to total
+    END FOR
+
+    CALCULATE the weekly average by dividing total by number of days
+    DISPLAY the weekly average followed by the word "degrees"
+
+ELSE
+    CONVERT first letter of inputDay to uppercase for proper formatting
+    CHECK if formatted day exists in daysOfWeek
+
+    IF it exists
+        FIND index of matching day
+        DISPLAY the temperature at that index from temperatures ArrayList followed by "degrees"
+    ELSE
+        DISPLAY "Invalid input. Please enter a valid day or 'week'."
+    END IF
+END IF
+
+END
